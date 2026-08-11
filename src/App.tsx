@@ -15,7 +15,7 @@ function App() {
   return (
     <div className="app">
       <header className="header">
-        <div className="logo"><span className="logo-mark">J</span><span>jethr</span></div>
+        <div className="logo" aria-label="itaHR">ita<span>HR</span></div>
         <span className="year-badge">2026 estimate</span>
       </header>
       <main>
